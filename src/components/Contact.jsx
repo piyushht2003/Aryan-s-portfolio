@@ -39,7 +39,7 @@ const Contact = () => {
         {/* Social Links */}
         <div className="mt-12 flex gap-10 text-[10px] uppercase font-general tracking-[0.2em] opacity-40">
           <a href="#" className="hover:opacity-100 hover:text-white transition-all">Instagram</a>
-          <a href="#" className="hover:opacity-100 hover:text-white transition-all">LinkedIn</a>
+          <a href="https://www.linkedin.com/in/aryan-choudhary-3a8969217?utm_source=share_via&utm_content=profile&utm_medium=member_android" className="hover:opacity-100 hover:text-white transition-all">LinkedIn</a>
           <a href="#" className="hover:opacity-100 hover:text-white transition-all">Twitter</a>
         </div>
       </div>
