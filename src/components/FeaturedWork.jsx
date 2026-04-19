@@ -5,7 +5,7 @@ import AnimatedTitle from "./AnimatedTitle";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const About = () => {
+const FeaturedWork = () => {
   useGSAP(() => {
     const clipAnimation = gsap.timeline({
       scrollTrigger: {
@@ -26,7 +26,7 @@ const About = () => {
   });
 
   return (
-    <div id="about" className="min-h-screen w-screen bg-blue-50">
+    <div className="min-h-screen w-screen bg-blue-50">
       <div className="relative mb-24 mt-36 flex flex-col items-center gap-5 px-5">
         {/* <p className="font-general text-sm uppercase tracking-[0.3em] md:text-[10px] text-blue-500">
           The Architect of the Realm
@@ -63,4 +63,4 @@ const About = () => {
   );
 };
 
-export default About;
+export default FeaturedWork;

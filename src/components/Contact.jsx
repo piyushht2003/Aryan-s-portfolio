@@ -29,7 +29,7 @@ const Contact = () => {
       </div>
 
       <div className="mt-12 flex flex-col items-center gap-4">
-        <a href="mailto:your-email@example.com">
+        <a href="mailto:creaverostudio@gmail.com">
           <Button 
             title="Contact Me" 
             containerClass="cursor-pointer !bg-white !text-black px-10 py-4 transition-transform hover:scale-105 active:scale-95" 

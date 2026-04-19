@@ -99,21 +99,31 @@ export const BentoCard = ({ src, title, description, isComingSoon }) => {
 };
 
 const Features = () => (
-  <section className="bg-black pb-52">
+  <section id="portfolio" className="bg-black pb-52">
     <div className="container mx-auto px-3 md:px-10">
       <div className="px-5 py-32">
-        <p className="font-circular-web text-lg text-blue-50">
-          The AI-Powered Creative Playground
-        </p>
-        <p className="max-w-md font-circular-web text-lg text-blue-50 opacity-50">
-          I’m obsessed with the intersection of traditional animation and generative AI. 
-          By mixing human creativity with agentic tools, I'm building faster, 
-          smoother, and more immersive worlds that weren't possible yesterday.
-        </p>
+        <div className="flex flex-col gap-2">
+          {/* Company / Studio Name Heading */}
+          <h2 className="font-general text-sm uppercase tracking-[0.5em] text-blue-50 opacity-70">
+            Creavero Studio
+          </h2>
+
+          {/* Main Hook */}
+          <p className="font-circular-web text-2xl font-semibold text-blue-50 mt-2">
+            The AI-Powered Creative Playground
+          </p>
+
+          {/* Description */}
+          <p className="max-w-md font-circular-web text-lg text-blue-50 opacity-50 leading-relaxed">
+            I’m obsessed with the intersection of traditional animation and generative AI. 
+            By mixing human creativity with agentic tools, I'm building faster, 
+            smoother, and more immersive worlds that weren't possible yesterday.
+          </p>
+        </div>
       </div>
 
       <BentoTilt className="border-hsla relative mb-7 h-96 w-full overflow-hidden rounded-md md:h-[65vh]">
-      <BentoCard
+      <BentoCard 
         src="videos/feature-1.mp4"
         title={
           <>

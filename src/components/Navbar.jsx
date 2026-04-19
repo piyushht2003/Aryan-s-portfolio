@@ -6,7 +6,7 @@ import { TiLocationArrow } from "react-icons/ti";
 
 import Button from "./Button";
 
-const navItems = ["Portfolio", "About", "Contact"];
+const navItems = ["Portfolio", "Contact"];
 
 const NavBar = () => {
   // State for toggling audio and visual indicator
